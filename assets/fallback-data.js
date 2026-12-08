@@ -7,10 +7,10 @@ window.fallbackMindMapData = {
     "arxivWatch": {
       "category": "cs.CV",
       "feed": "https://export.arxiv.org/api/query (keyword-batched)",
-      "fetchedAt": "2026-12-07T13:39:34Z",
+      "fetchedAt": "2026-12-08T14:34:14Z",
       "lookbackDays": 120,
       "maxResults": 100,
-      "matchedPapers": 12,
+      "matchedPapers": 15,
       "failedTerms": []
     }
   },
@@ -454,6 +454,57 @@ window.fallbackMindMapData = {
                   "venue": "PR",
                   "link": "https://www.sciencedirect.com/science/article/pii/S0031320326000336",
                   "code": "https://github.com/Yiniaie/DNN-aided-LRSD"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "自动追踪 Auto Watch",
+          "children": [
+            {
+              "name": "常规候选",
+              "children": [
+                {
+                  "name": "优化建模/深度展开候选",
+                  "children": [
+                    {
+                      "name": "Saliency-Conditioned Nonlinear Representation Learning for Infrared Small Target Detection",
+                      "type": "paper",
+                      "year": "2026",
+                      "venue": "arXiv",
+                      "link": "https://arxiv.org/abs/2612.11300v1",
+                      "pdf": "https://arxiv.org/pdf/2612.11300v1",
+                      "authors": "Yiming Zhu, Jianuo Chen, Shuai Yuan, Yecheng Zhao, Meng Yang, Lang Wu, Guangmang Cui, Jufeng Zhao",
+                      "abstract": "Infrared small target detection (IRSTD) plays a critical role in long-range early warning and low-altitude surveillance. However, many existing IRSTD methods struggle to discriminate dim targets embedded in complex backgrounds, because target-related information is generally used only as a weighting or enhancement signal, while nonlinear mappings are applied uniformly across target and background regions. To tackle this issue, we investigate IRSTD from the perspective of saliency-conditioned nonlinear representation learning problem driven by target-relevance modulation and propose a Saliency-Guided Kolmogorov-Arnold Network (SG-KAN). Specifically, a differentiable local contrast-enhanced axial attention module (DLCE-Attn) is first designed to extract local discriminative cues via multi-scale center-surround differences and finite-difference responses, while capturing long-range context through axial attention. A saliency-guided KAN bottleneck (SG-KANB) is then introduced to apply complementary input modulation before branch-specific transformations. Within SG-KANB, an infrared-oriented sparse sine KAN layer (IR-SSKAL) with a bounded input domain aligns intermediate feature inputs with the function grid, and a stop-gradient operation on the background gating weights establishes asymmetric gradient feedback to couple forward representation formation with conditioning-signal learning. Extensive experiments on public IRSTD benchmarks demonstrate that SG-KAN achieves competitive detection accuracy and favorable robustness, and ablation studies validate the effectiveness of the proposed components.",
+                      "comment": "16 pages, 11 figures, 8 tables",
+                      "journal_ref": "",
+                      "doi": "",
+                      "arxiv_id": "2612.11300v1",
+                      "primary_category": "cs.CV",
+                      "categories": [
+                        "cs.CV"
+                      ],
+                      "published": "2026-12-07T15:27:52Z",
+                      "updated": "2026-12-07T15:27:52Z",
+                      "source_kind": "arxiv-watch",
+                      "source_label": "arXiv Auto Watch",
+                      "classification_group": "优化建模/深度展开候选",
+                      "classification_tags": [
+                        "infrared small target detection",
+                        "IRSTD",
+                        "infrared",
+                        "small target",
+                        "detection",
+                        "sparse"
+                      ],
+                      "classification_score": 13,
+                      "venue_tier": "preprint",
+                      "venue_status": "preprint",
+                      "venue_signal": "arxiv",
+                      "_bucket": "常规候选"
+                    }
+                  ]
                 }
               ]
             }
@@ -1203,6 +1254,45 @@ window.fallbackMindMapData = {
                   "name": "多帧与跟踪候选",
                   "children": [
                     {
+                      "name": "Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection",
+                      "type": "paper",
+                      "year": "2026",
+                      "venue": "arXiv",
+                      "link": "https://arxiv.org/abs/2612.10663v1",
+                      "pdf": "https://arxiv.org/pdf/2612.10663v1",
+                      "authors": "Xiang Zhou, Ruojing Li, Yingqian Wang, Xin Zhang, Xinyi Ying, Huaiyu Chen, Jun Chen",
+                      "abstract": "Multi-frame infrared small target (MIRST) detection requires both effective use of temporal evidence to distinguish dim targets from dynamic clutter and efficient frame-wise inference for practical deployment. Temporal-window methods preserve fine-grained evidence but require multi-frame buffering and redundant computation over overlapping windows, whereas streaming detectors support efficient long-horizon modeling through one-pass processing and cached states but may attenuate weak target cues through recurrent compression. To bridge this accuracy--efficiency gap, we propose Asymmetric Temporal Modulation Distillation (ATMD), which transfers temporal discrimination from Temporal Guided Spatial Mamba Network (TGSMNet), a temporal-window teacher that converts window-level temporal evidence into spatial modulation, to TGSMNet-S, a lightweight streaming student that preserves the same spatial-recalibration mechanism through recurrent state updates. Despite their different temporal mechanisms, both models expose temporally generated scale--shift coefficients that form a functionally aligned distillation interface without architecture-specific feature matching. Through this interface, ATMD imposes teacher-relative directional constraints that penalize student coefficient deficits in target regions and excesses in background regions. Across three public MIRST benchmarks, TGSMNet achieves favorable target-recovery and false-alarm trade-offs, while TGSMNet-S retains competitive detection using 73.4\\% fewer parameters and 75.7\\% fewer GFLOPs, with up to 5.1$\\times$ higher throughput and 4.4$\\times$--8.3$\\times$ lower peak memory than its teacher.",
+                      "comment": "",
+                      "journal_ref": "",
+                      "doi": "",
+                      "arxiv_id": "2612.10663v1",
+                      "primary_category": "cs.CV",
+                      "categories": [
+                        "cs.CV",
+                        "cs.AI"
+                      ],
+                      "published": "2026-12-07T09:14:25Z",
+                      "updated": "2026-12-07T09:14:25Z",
+                      "source_kind": "arxiv-watch",
+                      "source_label": "arXiv Auto Watch",
+                      "classification_group": "多帧与跟踪候选",
+                      "classification_tags": [
+                        "infrared small target detection",
+                        "MIRST",
+                        "infrared",
+                        "small target",
+                        "weak target",
+                        "detection",
+                        "multi-frame",
+                        "temporal"
+                      ],
+                      "classification_score": 14,
+                      "venue_tier": "preprint",
+                      "venue_status": "preprint",
+                      "venue_signal": "arxiv",
+                      "_bucket": "常规候选"
+                    },
+                    {
                       "name": "DGNet: Dual-knowledge Guided Network for Infrared Small Target Detection",
                       "type": "paper",
                       "year": "2026",
@@ -1639,6 +1729,83 @@ window.fallbackMindMapData = {
                       "_bucket": "常规候选"
                     },
                     {
+                      "name": "FAINT: A Factor-Controlled Video Generator and Dataset for Infrared Small-Target Detection",
+                      "type": "paper",
+                      "year": "2026",
+                      "venue": "arXiv",
+                      "link": "https://arxiv.org/abs/2612.09646v1",
+                      "pdf": "https://arxiv.org/pdf/2612.09646v1",
+                      "authors": "Hrishikesh Singh, Aarti Sharma, Millie Pant",
+                      "abstract": "Understanding why an infrared small-target detector fails requires separating the effects of target contrast, size, motion, background and sensor noise. These conditions vary together in existing benchmarks, and most are absent from their annotations. We introduce FAINT, a configurable generator of infrared small-target video with sub-pixel target states, multiple mask conventions and per-frame records of the generation settings and measured output. It combines pixel-integrated target models with target-cleaned real backgrounds and solves target amplitude for a requested local contrast. The model is calibrated to apparent signatures in the available 8-bit imagery. Across the tested sensor-noise sweeps, median realised contrast remains within 2% of the request. Comparisons with real data assess contrast, peak signal-to-noise ratio and area separately for point and resolved targets. Five reproducible corpora provide 465,474 frames for evaluation and training. Using these data, we find that changing the mask convention alone causes 94.5% of predictions that exactly match one rule to fall below intersection-over-union 0.5 under another. Three-seed DNANet experiments also show that the preferred synthetic training distribution depends on the real test set. Restricting FAINT to bright targets raises mean recall on IRSTD-1k and NUAA-SIRST, while the full range performs better on point-dominated IRDST-real. Pre-training improves low-label NUAA-SIRST scores and reduces IRSTD-1k recall and mIoU. For temporal detection, training the public 40-frame DeepPro-Plus on FAINT improves zero-shot TSIRMT detection probability from 0.655 to 0.832 and reduces false-alarm pixels by 21.9 times relative to NUDT-MIRSDT training. These experiments show how controlled generation can help interpret annotation effects and training-data choices in IRST evaluation.",
+                      "comment": "39 pages, 14 figures, 29 tables. Main paper with supplementary material included as appendices",
+                      "journal_ref": "",
+                      "doi": "",
+                      "arxiv_id": "2612.09646v1",
+                      "primary_category": "cs.CV",
+                      "categories": [
+                        "cs.CV",
+                        "cs.AI"
+                      ],
+                      "published": "2026-12-06T11:44:12Z",
+                      "updated": "2026-12-06T11:44:12Z",
+                      "source_kind": "arxiv-watch",
+                      "source_label": "arXiv Auto Watch",
+                      "classification_group": "数据集/综述/基准候选",
+                      "classification_tags": [
+                        "IRSTD",
+                        "SIRST",
+                        "infrared",
+                        "IRST",
+                        "sub-pixel target",
+                        "detection",
+                        "dataset"
+                      ],
+                      "classification_score": 14,
+                      "venue_tier": "preprint",
+                      "venue_status": "preprint",
+                      "venue_signal": "arxiv",
+                      "_bucket": "常规候选"
+                    },
+                    {
+                      "name": "Infrared Anti-Submarine Detection for Underwater Vehicles: A Realistic Benchmark and Methodology",
+                      "type": "paper",
+                      "year": "2026",
+                      "venue": "arXiv",
+                      "link": "https://arxiv.org/abs/2612.10532v1",
+                      "pdf": "https://arxiv.org/pdf/2612.10532v1",
+                      "authors": "Guoyi Zhang, Yanjin Du, Zhengyao Zhao, Tongsu Zhang, Guangsheng Xu, Siyang Chen, Han Wang, Xiangpeng Xu, Xiaohu Zhang",
+                      "abstract": "Small uncrewed underwater vehicles increasingly challenge conventional underwater surveillance due to low acoustic and magnetic signatures. Infrared anti-submarine detection uses thermal-wake imaging as complementary sensing: hydrodynamic displacement disturbs the cool-skin layer and creates detectable surface thermal signatures even without cooling-water discharge. Progress is hindered by lacking pixel-wise annotated real-world datasets and dedicated segmentation methods. Weak thermal responses and spatially discontinuous wake structures impede local vortex perception, while wind-driven vortices and thermal fronts can look locally similar, requiring large-scale contextual reasoning. We establish AVP-IR-Wake-Seg, a large-scale real-world benchmark of 59,607 pixel-wise annotated infrared images collected over three years, covering diverse vehicle types, locations, and environmental conditions, with an environment-aware protocol: calm, windless training and wind-wave testing. We propose LRNet, a human-vision-inspired network progressively integrating fine-grained local vortex perception with global feature-correlation reasoning. Label-decoupled supervision and detail-body feature fusion aid faint vortex localization; LG-Adapter injects local representations into a pretrained Transformer for global wake recognition and background discrimination. LRNet outperforms 31 state-of-the-art methods across all 11 evaluation metrics. Camouflaged object detection and infrared small target detection benchmarks further validate the semantic interaction mechanism. Upon acceptance, the benchmark will be available at https://github.com/AVP-Group/AVP-IR-Wake-Seg.",
+                      "comment": "",
+                      "journal_ref": "",
+                      "doi": "",
+                      "arxiv_id": "2612.10532v1",
+                      "primary_category": "cs.CV",
+                      "categories": [
+                        "cs.CV"
+                      ],
+                      "published": "2026-12-07T07:44:23Z",
+                      "updated": "2026-12-07T07:44:23Z",
+                      "source_kind": "arxiv-watch",
+                      "source_label": "arXiv Auto Watch",
+                      "classification_group": "数据集/综述/基准候选",
+                      "classification_tags": [
+                        "infrared small target detection",
+                        "infrared",
+                        "thermal",
+                        "small target",
+                        "detection",
+                        "segmentation",
+                        "localization",
+                        "benchmark",
+                        "challenge"
+                      ],
+                      "classification_score": 11,
+                      "venue_tier": "preprint",
+                      "venue_status": "preprint",
+                      "venue_signal": "arxiv",
+                      "_bucket": "常规候选"
+                    },
+                    {
                       "name": "Traditional and Recent Approaches for Infrared Small Target Detection : Overview, Challenges and Perspectives (Part 2)",
                       "type": "paper",
                       "year": "2026",
@@ -1738,41 +1905,6 @@ window.fallbackMindMapData = {
                         "challenge"
                       ],
                       "classification_score": 8,
-                      "venue_tier": "preprint",
-                      "venue_status": "preprint",
-                      "venue_signal": "arxiv",
-                      "_bucket": "常规候选"
-                    },
-                    {
-                      "name": "Degraded Infrared Small Object Detection via Degradation-Adapted Physics-Guided Restoration",
-                      "type": "paper",
-                      "year": "2026",
-                      "venue": "arXiv",
-                      "link": "https://arxiv.org/abs/2608.09311v2",
-                      "pdf": "https://arxiv.org/pdf/2608.09311v2",
-                      "authors": "Xinkai Lu, Wenjun Chen, Yi Li, Yi Chang, Luxin Yan",
-                      "abstract": "Infrared small object detection has made significant progress in recent years. However, degradations such as fog and nonuniformity can suppress target-background contrast, substantially increasing detection difficulty. Existing methods mainly rely on image restoration as preprocessing, but they are typically designed for specific degradation types and fail to generalize to varying degradations. To alleviate this, we propose DAISOD, a degradation-adapted infrared small object detection framework for robust detection under different degradations. DAISOD first identifies the type and severity of degradations, then adapts the processing via dedicated branches, and finally fuses the results for subsequent detection. Moreover, a physics-guided restoration mechanism is incorporated to explicitly estimate degradation parameters and remove degradation effects through physical models, avoiding excessive restoration that may erase small targets. Moreover, we construct a degraded infrared small object detection dataset covering diverse degradation types and levels. Extensive experiments show that DAISOD outperforms state-of-the-art methods under various degradation conditions.",
-                      "comment": "Accept by ICIG2026 (Oral)",
-                      "journal_ref": "",
-                      "doi": "",
-                      "arxiv_id": "2608.09311v2",
-                      "primary_category": "cs.CV",
-                      "categories": [
-                        "cs.CV"
-                      ],
-                      "published": "2026-08-10T08:54:46Z",
-                      "updated": "2026-08-16T03:15:59Z",
-                      "source_kind": "arxiv-watch",
-                      "source_label": "arXiv Auto Watch",
-                      "classification_group": "数据集/综述/基准候选",
-                      "classification_tags": [
-                        "infrared small object detection",
-                        "infrared",
-                        "small object",
-                        "detection",
-                        "dataset"
-                      ],
-                      "classification_score": 7,
                       "venue_tier": "preprint",
                       "venue_status": "preprint",
                       "venue_signal": "arxiv",
