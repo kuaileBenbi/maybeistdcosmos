@@ -7,7 +7,7 @@
     "arxivWatch": {
       "category": "cs.CV",
       "feed": "https://export.arxiv.org/api/query (keyword-batched)",
-      "fetchedAt": "2026-12-12T18:23:57Z",
+      "fetchedAt": "2026-12-14T19:28:44Z",
       "lookbackDays": 120,
       "maxResults": 100,
       "matchedPapers": 16,
@@ -502,17 +502,13 @@
                       "venue_tier": "preprint",
                       "venue_status": "preprint",
                       "venue_signal": "arxiv",
-                      "_bucket": "常规候选",
-                      "manual": true
+                      "_bucket": "常规候选"
                     }
-                  ],
-                  "manual": true
+                  ]
                 }
-              ],
-              "manual": true
+              ]
             }
-          ],
-          "manual": true
+          ]
         }
       ]
     },
@@ -1092,14 +1088,11 @@
                       "venue_tier": "top-journal",
                       "venue_status": "mentioned",
                       "venue_signal": "comment",
-                      "_bucket": "顶会/顶刊优先",
-                      "manual": true
+                      "_bucket": "顶会/顶刊优先"
                     }
-                  ],
-                  "manual": true
+                  ]
                 }
-              ],
-              "manual": true
+              ]
             },
             {
               "name": "常规候选",
@@ -1143,8 +1136,7 @@
                       "venue_tier": "preprint",
                       "venue_status": "preprint",
                       "venue_signal": "arxiv",
-                      "_bucket": "常规候选",
-                      "manual": true
+                      "_bucket": "常规候选"
                     },
                     {
                       "name": "SANet: Selective Attention Network for Infrared Small Target Detection",
@@ -1181,8 +1173,7 @@
                       "venue_tier": "preprint",
                       "venue_status": "preprint",
                       "venue_signal": "arxiv",
-                      "_bucket": "常规候选",
-                      "manual": true
+                      "_bucket": "常规候选"
                     },
                     {
                       "name": "IRSTD-Agent: Agentic Infrared Small Target Detection via Zoom-Guided Interaction Learning",
@@ -1220,8 +1211,7 @@
                       "venue_tier": "preprint",
                       "venue_status": "preprint",
                       "venue_signal": "arxiv",
-                      "_bucket": "常规候选",
-                      "manual": true
+                      "_bucket": "常规候选"
                     },
                     {
                       "name": "PICANet: Physics-Informed Cascaded Asymmetric Network for Infrared Small Target Detection",
@@ -1256,11 +1246,9 @@
                       "venue_tier": "preprint",
                       "venue_status": "preprint",
                       "venue_signal": "arxiv",
-                      "_bucket": "常规候选",
-                      "manual": true
+                      "_bucket": "常规候选"
                     }
-                  ],
-                  "manual": true
+                  ]
                 },
                 {
                   "name": "多帧与跟踪候选",
@@ -1270,21 +1258,21 @@
                       "type": "paper",
                       "year": "2026",
                       "venue": "arXiv",
-                      "link": "https://arxiv.org/abs/2612.10663v3",
-                      "pdf": "https://arxiv.org/pdf/2612.10663v3",
+                      "link": "https://arxiv.org/abs/2612.10663v4",
+                      "pdf": "https://arxiv.org/pdf/2612.10663v4",
                       "authors": "Xiang Zhou, Ruojing Li, Yingqian Wang, Xin Zhang, Xinyi Ying, Huaiyu Chen, Jun Chen",
-                      "abstract": "Multi-frame infrared small target (MIRST) detection requires both effective use of temporal evidence to distinguish dim targets from dynamic clutter and efficient frame-wise inference for practical deployment. Temporal-window methods preserve fine-grained evidence but require multi-frame buffering and redundant computation over overlapping windows, whereas streaming detectors support efficient long-horizon modeling through one-pass processing and cached states but may attenuate weak target cues through recurrent compression. To bridge this accuracy--efficiency gap, we propose Asymmetric Temporal Modulation Distillation (ATMD), which transfers temporal discrimination from Temporal Guided Spatial Mamba Network (TGSMNet), a temporal-window teacher that converts window-level temporal evidence into spatial modulation, to TGSMNet-S, a lightweight streaming student that preserves the same spatial-recalibration mechanism through recurrent state updates. Despite their different temporal mechanisms, both models expose temporally generated scale--shift coefficients that form a functionally aligned distillation interface without architecture-specific feature matching. Through this interface, ATMD imposes teacher-relative directional constraints that penalize student coefficient deficits in target regions and excesses in background regions. Across three public MIRST benchmarks, TGSMNet achieves favorable target-recovery and false-alarm trade-offs, while TGSMNet-S retains competitive detection using 73.4\\% fewer parameters and 75.7\\% fewer GFLOPs, with 6.9$\\times$ the throughput and lower peak memory than its teacher.",
+                      "abstract": "Multi-frame infrared small target (MIRST) detection requires both effective use of temporal evidence to distinguish dim targets from dynamic clutter and efficient frame-wise inference for practical deployment. Temporal-window methods preserve fine-grained evidence but require multi-frame buffering and redundant computation over overlapping windows, whereas streaming detectors support efficient long-horizon modeling through one-pass processing and cached states but may attenuate weak target cues through recurrent compression. To bridge this accuracy-efficiency gap, we propose Asymmetric Temporal Modulation Distillation (ATMD), which transfers temporal discrimination from Temporal Guided Spatial Mamba Network (TGSMNet), a temporal-window teacher that converts window-level temporal evidence into spatial modulation, to TGSMNet-S, a lightweight streaming student that preserves the same spatial-recalibration mechanism through recurrent state updates. Despite their different temporal mechanisms, both models expose temporally generated scale-shift coefficients that form a functionally aligned distillation interface without architecture-specific feature matching. Through this interface, ATMD imposes teacher-relative directional constraints that penalize student coefficient deficits in target regions and excesses in background regions. Across three public MIRST benchmarks, TGSMNet achieves favorable target-recovery and false-alarm trade-offs, while TGSMNet-S retains competitive detection using 73.4% fewer parameters and 75.7% fewer GFLOPs, with 6.9x the throughput and lower peak memory than its teacher.",
                       "comment": "",
                       "journal_ref": "",
                       "doi": "",
-                      "arxiv_id": "2612.10663v3",
+                      "arxiv_id": "2612.10663v4",
                       "primary_category": "cs.CV",
                       "categories": [
                         "cs.CV",
                         "cs.AI"
                       ],
                       "published": "2026-12-07T09:14:25Z",
-                      "updated": "2026-12-10T13:30:32Z",
+                      "updated": "2026-12-11T11:27:12Z",
                       "source_kind": "arxiv-watch",
                       "source_label": "arXiv Auto Watch",
                       "classification_group": "多帧与跟踪候选",
@@ -1302,8 +1290,7 @@
                       "venue_tier": "preprint",
                       "venue_status": "preprint",
                       "venue_signal": "arxiv",
-                      "_bucket": "常规候选",
-                      "manual": true
+                      "_bucket": "常规候选"
                     },
                     {
                       "name": "IRSTD-Agent: From Visual Perception to Interactive Cognition of Infrared Small Targets",
@@ -1340,8 +1327,7 @@
                       "venue_tier": "preprint",
                       "venue_status": "preprint",
                       "venue_signal": "arxiv",
-                      "_bucket": "常规候选",
-                      "manual": true
+                      "_bucket": "常规候选"
                     },
                     {
                       "name": "DGNet: Dual-knowledge Guided Network for Infrared Small Target Detection",
@@ -1377,17 +1363,13 @@
                       "venue_tier": "preprint",
                       "venue_status": "preprint",
                       "venue_signal": "arxiv",
-                      "_bucket": "常规候选",
-                      "manual": true
+                      "_bucket": "常规候选"
                     }
-                  ],
-                  "manual": true
+                  ]
                 }
-              ],
-              "manual": true
+              ]
             }
-          ],
-          "manual": true
+          ]
         }
       ]
     },
@@ -1743,8 +1725,7 @@
                       "venue_tier": "preprint",
                       "venue_status": "preprint",
                       "venue_signal": "arxiv",
-                      "_bucket": "常规候选",
-                      "manual": true
+                      "_bucket": "常规候选"
                     },
                     {
                       "name": "ADGNet: Asymmetric Dual-text Guided Network for Infrared Small Target Detection",
@@ -1782,8 +1763,7 @@
                       "venue_tier": "preprint",
                       "venue_status": "preprint",
                       "venue_signal": "arxiv",
-                      "_bucket": "常规候选",
-                      "manual": true
+                      "_bucket": "常规候选"
                     },
                     {
                       "name": "FAINT: A Factor-Controlled Video Generator and Dataset for Infrared Small-Target Detection",
@@ -1821,8 +1801,7 @@
                       "venue_tier": "preprint",
                       "venue_status": "preprint",
                       "venue_signal": "arxiv",
-                      "_bucket": "常规候选",
-                      "manual": true
+                      "_bucket": "常规候选"
                     },
                     {
                       "name": "Infrared Anti-Submarine Detection for Underwater Vehicles: A Realistic Benchmark and Methodology",
@@ -1861,8 +1840,7 @@
                       "venue_tier": "preprint",
                       "venue_status": "preprint",
                       "venue_signal": "arxiv",
-                      "_bucket": "常规候选",
-                      "manual": true
+                      "_bucket": "常规候选"
                     },
                     {
                       "name": "Traditional and Recent Approaches for Infrared Small Target Detection : Overview, Challenges and Perspectives (Part 2)",
@@ -1897,8 +1875,7 @@
                       "venue_tier": "preprint",
                       "venue_status": "preprint",
                       "venue_signal": "arxiv",
-                      "_bucket": "常规候选",
-                      "manual": true
+                      "_bucket": "常规候选"
                     },
                     {
                       "name": "Traditional and Recent Approaches for Infrared Small Target Detection : Overview, Challenges and Perspectives (Part 1)",
@@ -1933,8 +1910,7 @@
                       "venue_tier": "preprint",
                       "venue_status": "preprint",
                       "venue_signal": "arxiv",
-                      "_bucket": "常规候选",
-                      "manual": true
+                      "_bucket": "常规候选"
                     },
                     {
                       "name": "Prompt and Refinement: Asymmetric Mutual Learning for Infrared Small Target Detection with Noisy Labels",
@@ -1969,17 +1945,13 @@
                       "venue_tier": "preprint",
                       "venue_status": "preprint",
                       "venue_signal": "arxiv",
-                      "_bucket": "常规候选",
-                      "manual": true
+                      "_bucket": "常规候选"
                     }
-                  ],
-                  "manual": true
+                  ]
                 }
-              ],
-              "manual": true
+              ]
             }
-          ],
-          "manual": true
+          ]
         }
       ]
     }
