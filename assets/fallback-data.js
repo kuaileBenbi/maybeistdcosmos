@@ -7,7 +7,7 @@ window.fallbackMindMapData = {
     "arxivWatch": {
       "category": "cs.CV",
       "feed": "https://export.arxiv.org/api/query (keyword-batched)",
-      "fetchedAt": "2026-12-21T10:44:43Z",
+      "fetchedAt": "2026-12-22T10:22:53Z",
       "lookbackDays": 120,
       "maxResults": 100,
       "matchedPapers": 15,
