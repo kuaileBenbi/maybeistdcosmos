@@ -7,10 +7,10 @@
     "arxivWatch": {
       "category": "cs.CV",
       "feed": "https://export.arxiv.org/api/query (keyword-batched)",
-      "fetchedAt": "2026-12-23T10:15:14Z",
+      "fetchedAt": "2026-12-24T10:32:01Z",
       "lookbackDays": 120,
       "maxResults": 100,
-      "matchedPapers": 15,
+      "matchedPapers": 16,
       "failedTerms": []
     }
   },
@@ -1754,6 +1754,43 @@
                         "dataset"
                       ],
                       "classification_score": 14,
+                      "venue_tier": "preprint",
+                      "venue_status": "preprint",
+                      "venue_signal": "arxiv",
+                      "_bucket": "常规候选"
+                    },
+                    {
+                      "name": "Rethinking Domain-Incremental Learning for IRSTD: A Cross-Platform Domain-Variant Channel Decorrelation Method",
+                      "type": "paper",
+                      "year": "2026",
+                      "venue": "arXiv",
+                      "link": "https://arxiv.org/abs/2612.38237v1",
+                      "pdf": "https://arxiv.org/pdf/2612.38237v1",
+                      "authors": "Yuji Wang, Ruojing Li, Xiangqian Liu, Rixiang Ni, Zhengxing Long, Yan Zhang, Boyang Li, Hao Chang",
+                      "abstract": "Infrared small target detection (IRSTD) methods have achieved impressive performance, but existing models often suffer from severe catastrophic forgetting and performance degradation when transferred to emerging domains (e.g., from air-based to space-based platforms). To address these challenges, we define the Cross-Platform Domain-Incremental Learning (CP-DIL) task. Unlike conventional dataset-level incremental learning, the intrinsic difficulty of CP-DIL lies in domain gaps induced by platform-inherent discrepancies---such as sensors, wavebands, and observation geometries---rather than nominal distribution shifts between benchmarks. Therefore, we propose a novel Cross-Platform Domain-Variant Channel Decorrelation method for IRSTD. Specifically, we first design a Complexity-Guided Domain-Aware Replay (CDAR) strategy. This strategy selects representative samples as historical knowledge by evaluating infrared small-target characteristics (i.e., background complexity, platform-level detection difficulty, and sample-level detection scores). Then, we introduce a Target-Aware Domain-Variant Channel Decorrelation (T-DVCD) module. This module identifies unstable channel relations by comparing platform-wise mean covariances of current and replay samples. It selectively decorrelates these relations and uses local sparse responses to reduce penalties on potentially target-sensitive channels. Furthermore, we develop IRSTD-CP, the first specialized cross-platform benchmark, containing 4,290 samples across space-, air-, and land-based environments. Experimental results demonstrate that our method effectively alleviates historical-domain forgetting and improves overall detection performance compared with existing incremental learning methods.",
+                      "comment": "",
+                      "journal_ref": "",
+                      "doi": "",
+                      "arxiv_id": "2612.38237v1",
+                      "primary_category": "cs.CV",
+                      "categories": [
+                        "cs.CV"
+                      ],
+                      "published": "2026-12-23T03:21:59Z",
+                      "updated": "2026-12-23T03:21:59Z",
+                      "source_kind": "arxiv-watch",
+                      "source_label": "arXiv Auto Watch",
+                      "classification_group": "数据集/综述/基准候选",
+                      "classification_tags": [
+                        "infrared small target detection",
+                        "IRSTD",
+                        "infrared",
+                        "small target",
+                        "detection",
+                        "dataset",
+                        "benchmark"
+                      ],
+                      "classification_score": 13,
                       "venue_tier": "preprint",
                       "venue_status": "preprint",
                       "venue_signal": "arxiv",
