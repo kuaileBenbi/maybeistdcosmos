@@ -7,7 +7,7 @@
     "arxivWatch": {
       "category": "cs.CV",
       "feed": "https://export.arxiv.org/api/query (keyword-batched)",
-      "fetchedAt": "2026-12-27T10:25:18Z",
+      "fetchedAt": "2026-12-28T11:42:02Z",
       "lookbackDays": 120,
       "maxResults": 100,
       "matchedPapers": 16,
