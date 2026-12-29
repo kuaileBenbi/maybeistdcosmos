@@ -7,10 +7,10 @@ window.fallbackMindMapData = {
     "arxivWatch": {
       "category": "cs.CV",
       "feed": "https://export.arxiv.org/api/query (keyword-batched)",
-      "fetchedAt": "2026-12-28T11:42:02Z",
+      "fetchedAt": "2026-12-29T11:11:30Z",
       "lookbackDays": 120,
       "maxResults": 100,
-      "matchedPapers": 16,
+      "matchedPapers": 17,
       "failedTerms": []
     }
   },
@@ -1049,6 +1049,51 @@ window.fallbackMindMapData = {
         {
           "name": "自动追踪 Auto Watch",
           "children": [
+            {
+              "name": "顶会/顶刊优先",
+              "children": [
+                {
+                  "name": "多帧与跟踪候选",
+                  "children": [
+                    {
+                      "name": "Infrared Small Target Tracking under Arbitrary One-to-Many Separation",
+                      "type": "paper",
+                      "year": "2026",
+                      "venue": "TGRS",
+                      "link": "https://arxiv.org/abs/2612.42811v1",
+                      "pdf": "https://arxiv.org/pdf/2612.42811v1",
+                      "authors": "Fei Feng, Xiangbo Shu, Binqian Xu, Boyang Li, Weidong Sheng, Kehua Guo, Yimian Dai",
+                      "abstract": "In infrared space surveillance, a single target may separate into an unknown number of child targets. We formulate and investigate the problem of arbitrary One-to-Many separation tracking for dim infrared small targets, which requires identifying separation events and recovering associations between a main trajectory and multiple child trajectories without prespecifying the number of child targets. To support this investigation, we construct two simulated separation-tracking datasets, SepTrackLA and SepTrackDS, covering low-altitude and deep-space backgrounds, respectively. We also introduce a new evaluation metric, Separation Determination Probability Accuracy, to quantify the proportion of correctly recovered child trajectories within each separation event. Building on this formulation, we propose SepTracker, a separation-aware tracking method incorporating a Dynamic Adaptive Grouping Inference Strategy. Based on same-parent affinities between detections, this strategy adaptively identifies groups of child targets originating from the same parent, enabling variable-cardinality grouping and separation event modeling. Furthermore, we introduce a Dual-space Soft Hyperedge Aggregation module comprising two complementary branches: a node-centered soft hyperedge aggregation branch that models local structures among same-parent child targets within each batch, and a prototype-centered semantic aggregation branch that introduces a learnable prototype bank to provide global semantic constraints on same-parent target representations across batches. Experimental results demonstrate that SepTracker achieves improved separation identification and trajectory tracking performance in arbitrary One-to-Many scenarios, validating its effectiveness in both low-altitude and deep-space settings. Our code and model is released at https://github.com/feifeng3989/SepTracker",
+                      "comment": "IEEE TGRS 2026",
+                      "journal_ref": "",
+                      "doi": "",
+                      "arxiv_id": "2612.42811v1",
+                      "primary_category": "cs.CV",
+                      "categories": [
+                        "cs.CV"
+                      ],
+                      "published": "2026-12-26T13:54:00Z",
+                      "updated": "2026-12-26T13:54:00Z",
+                      "source_kind": "arxiv-watch",
+                      "source_label": "arXiv Auto Watch",
+                      "classification_group": "多帧与跟踪候选",
+                      "classification_tags": [
+                        "infrared small target tracking",
+                        "infrared",
+                        "small target",
+                        "tracking",
+                        "trajectory"
+                      ],
+                      "classification_score": 7,
+                      "venue_tier": "top-journal",
+                      "venue_status": "mentioned",
+                      "venue_signal": "comment",
+                      "_bucket": "顶会/顶刊优先"
+                    }
+                  ]
+                }
+              ]
+            },
             {
               "name": "常规候选",
               "children": [
