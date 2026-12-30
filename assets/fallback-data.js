@@ -7,10 +7,10 @@ window.fallbackMindMapData = {
     "arxivWatch": {
       "category": "cs.CV",
       "feed": "https://export.arxiv.org/api/query (keyword-batched)",
-      "fetchedAt": "2026-12-29T11:11:30Z",
+      "fetchedAt": "2026-12-30T10:52:04Z",
       "lookbackDays": 120,
       "maxResults": 100,
-      "matchedPapers": 17,
+      "matchedPapers": 16,
       "failedTerms": []
     }
   },
@@ -1101,6 +1101,45 @@ window.fallbackMindMapData = {
                   "name": "单帧深度学习候选",
                   "children": [
                     {
+                      "name": "Seeing the Unseen: Harnessing the Contextual Potential of SAM3 for Infrared Small Target Detection via Attribute Evidence",
+                      "type": "paper",
+                      "year": "2026",
+                      "venue": "arXiv",
+                      "link": "https://arxiv.org/abs/2612.46534v1",
+                      "pdf": "https://arxiv.org/pdf/2612.46534v1",
+                      "authors": "Wen Guo, Fulong Cai, Wuzhou Quan, Mingqiang Wei",
+                      "abstract": "Infrared small target detection remains challenging due to the limited appearance cues of weak and spatially compact targets, making contextual discrimination essential for distinguishing targets from complex backgrounds. Large-scale vision foundation models, such as Segment Anything Model (SAM), offer rich pretrained representations that may capture transferable scene structures and contextual relationships. However, their broad visual perception capabilities do not directly translate into effective infrared small target localization. In this work, we explore how task-specific infrared evidence can harness the contextual potential of frozen SAM3 representations for small target detection. Specifically, we develop three attribute-oriented pathways to model local contrast, background-relative deviation, and scale-dependent responses, providing complementary evidence for target discrimination. Their fused evidence representation modulates the frozen scene context extracted by SAM3, while a progressive coarse-to-fine decoder propagates the modulated context and incorporates infrared features and evidence across resolutions for pixel-level prediction. Experiments on IRSTD-1K and SIRST-UAVB demonstrate that attribute-evidence conditioning enables effective utilization of frozen SAM3 representations and achieves competitive performance on infrared small target segmentation. Code will be released.",
+                      "comment": "14 pages, 6 figures, 6 tables, including supplementary material",
+                      "journal_ref": "",
+                      "doi": "",
+                      "arxiv_id": "2612.46534v1",
+                      "primary_category": "cs.CV",
+                      "categories": [
+                        "cs.CV"
+                      ],
+                      "published": "2026-12-29T13:00:10Z",
+                      "updated": "2026-12-29T13:00:10Z",
+                      "source_kind": "arxiv-watch",
+                      "source_label": "arXiv Auto Watch",
+                      "classification_group": "单帧深度学习候选",
+                      "classification_tags": [
+                        "infrared small target detection",
+                        "IRSTD",
+                        "SIRST",
+                        "infrared",
+                        "small target",
+                        "detection",
+                        "segmentation",
+                        "localization",
+                        "SAM"
+                      ],
+                      "classification_score": 20,
+                      "venue_tier": "preprint",
+                      "venue_status": "preprint",
+                      "venue_signal": "arxiv",
+                      "_bucket": "常规候选"
+                    },
+                    {
                       "name": "Seeing through Denoising: Frequency-guided One-step Denoising for Infrared Small Target Detection",
                       "type": "paper",
                       "year": "2026",
@@ -1325,42 +1364,6 @@ window.fallbackMindMapData = {
                         "temporal"
                       ],
                       "classification_score": 14,
-                      "venue_tier": "preprint",
-                      "venue_status": "preprint",
-                      "venue_signal": "arxiv",
-                      "_bucket": "常规候选"
-                    },
-                    {
-                      "name": "DGNet: Dual-knowledge Guided Network for Infrared Small Target Detection",
-                      "type": "paper",
-                      "year": "2026",
-                      "venue": "arXiv",
-                      "link": "https://arxiv.org/abs/2609.00666v1",
-                      "pdf": "https://arxiv.org/pdf/2609.00666v1",
-                      "authors": "Chenglong Yu, Mingzhu Xu, Jing Wang, Tongtong Wang, Pingping Miao, Liqiang Nie",
-                      "abstract": "InfRared Small Target Detection (IRSTD) is a prominent and challenging task in computer vision. In recent years, text-guided methods have significantly improved detection performance. However, they still suffer from two key limitations. First, a single text description simultaneously modeling both background and target leads to semantic entanglement, which contradicts the objective of background suppression and target enhancement. Second, reliance on image-specific textual prompts (requiring additional external models such as CLIP during inference) results in deployment constraints. To address these issues, we propose a novel Dual-knowledge Guided Network (DGNet) based on multiple generalizable texts. Specifically, we design a Prior-knowledge Wavelet Modulation (PWM) module, which leverages dual textual priors that separately characterize large-scale backgrounds and sparse targets to effectively disentangle and modulate entangled semantics in the frequency domain. Furthermore, we introduce a Consensus-knowledge Directional Alignment (CDA) loss, which models the initial state and the ideal target across samples as `complex background' and `bright target', respectively, thereby constructing a clear and unified directional optimization trajectory for the model. Extensive experiments on three public datasets demonstrate the superior performance of DGNet and the effectiveness of each component. The source code is available at https://github.com/iLearn-Lab/MM26-DGNet.",
-                      "comment": "Accepted by ACM Multimedia 2026 (MM '26)",
-                      "journal_ref": "",
-                      "doi": "10.1145/3767308.3836149",
-                      "arxiv_id": "2609.00666v1",
-                      "primary_category": "cs.CV",
-                      "categories": [
-                        "cs.CV"
-                      ],
-                      "published": "2026-09-01T03:44:47Z",
-                      "updated": "2026-09-01T03:44:47Z",
-                      "source_kind": "arxiv-watch",
-                      "source_label": "arXiv Auto Watch",
-                      "classification_group": "多帧与跟踪候选",
-                      "classification_tags": [
-                        "infrared small target detection",
-                        "IRSTD",
-                        "infrared",
-                        "small target",
-                        "detection",
-                        "trajectory"
-                      ],
-                      "classification_score": 13,
                       "venue_tier": "preprint",
                       "venue_status": "preprint",
                       "venue_signal": "arxiv",
@@ -1721,44 +1724,6 @@ window.fallbackMindMapData = {
                         "small target",
                         "detection",
                         "challenge"
-                      ],
-                      "classification_score": 18,
-                      "venue_tier": "preprint",
-                      "venue_status": "preprint",
-                      "venue_signal": "arxiv",
-                      "_bucket": "常规候选"
-                    },
-                    {
-                      "name": "ADGNet: Asymmetric Dual-text Guided Network for Infrared Small Target Detection",
-                      "type": "paper",
-                      "year": "2026",
-                      "venue": "arXiv",
-                      "link": "https://arxiv.org/abs/2609.00853v1",
-                      "pdf": "https://arxiv.org/pdf/2609.00853v1",
-                      "authors": "Tongtong Wang, Mingzhu Xu, Chenglong Yu, Jing Wang, Xiaohui Lin, Weili Guan",
-                      "abstract": "InfRared Small Target Detection (IRSTD) is a challenging task. Relying solely on pixel-level information, vision-only methods struggle to distinguish targets from clutter. Current multimodal methods typically describe both targets and backgrounds with a single textual prompt. Such an approach lacks dedicated regional guidance and ignores infrared semantic asymmetry. Consequently, it provides insufficient background suppression information and introduces severe feature optimization conflicts, overwhelming small targets with noise. To address these issues, we propose a novel Asymmetric Dual-text Guided Network (ADGNet). Specifically, accounting for the infrared semantic asymmetry, we first design the Asymmetric Dual-text Prompt (ADP), comprising an image-agnostic abstract target prompt and an image-specific detailed background prompt. To leverage these prompts, we introduce an Asymmetric Dual-Branch Interaction (ADBI) module to separately guide visual features with their respective text priors, protecting targets from noise while suppressing background clutter. Subsequently, we introduce an Adaptive Feature Aggregation (AFA) module to dynamically fuse features from the two branches. Furthermore, we construct a multimodal Asymmetric Image-Text Infrared (AITIR) dataset by providing asymmetric text annotations for three public datasets (IRSTD-1K, NUDT-SIRST, and SIRST). Extensive experiments demonstrate that ADGNet outperforms 21 state-of-the-art (SOTA) methods. Code is available at https://github.com/iLearn-Lab/MM26-ADGNet.",
-                      "comment": "10 pages, 10 figures. Accepted by the 34th ACM International Conference on Multimedia (ACM Multimedia 2026)",
-                      "journal_ref": "",
-                      "doi": "",
-                      "arxiv_id": "2609.00853v1",
-                      "primary_category": "cs.CV",
-                      "categories": [
-                        "cs.CV",
-                        "cs.AI"
-                      ],
-                      "published": "2026-09-01T07:48:22Z",
-                      "updated": "2026-09-01T07:48:22Z",
-                      "source_kind": "arxiv-watch",
-                      "source_label": "arXiv Auto Watch",
-                      "classification_group": "数据集/综述/基准候选",
-                      "classification_tags": [
-                        "infrared small target detection",
-                        "IRSTD",
-                        "SIRST",
-                        "infrared",
-                        "small target",
-                        "detection",
-                        "dataset"
                       ],
                       "classification_score": 18,
                       "venue_tier": "preprint",
